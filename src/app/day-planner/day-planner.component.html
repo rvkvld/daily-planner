@@ -1,6 +1,6 @@
 <app-add-task (addTaskEvent)="handleNewTask($event)"></app-add-task>
 
-@for(task of tasks; track task.completed){ @if(!task.completed){
+@for(task of tasks; track task.id){ @if(!task.completed){
 <div>
   <button class="task-button" (click)="selectTask(task)" [appHighlight]="task.isDueToday">
     {{task.name}}{{task.time | date: ", MMMM d, yyyy": "EST"}} <br> {{task.name}} at
@@ -10,7 +10,7 @@
 } }
 <h2>Task Details</h2>
 @if(selectedTask){
-<app-task [task]="selectedTask" (click)="handleCompleteTask()"
+<app-task [task]="selectedTask" (completeTask)="handleCompleteTask()"
   >{{selectedTask.name}}</app-task
 >
 }
