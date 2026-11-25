@@ -1,0 +1,16 @@
+import { Component } from '@angular/core';
+import { ChildComponent } from '../child/child.component';
+
+@Component({
+  selector: 'app-parent',
+  standalone: true,
+  imports: [ChildComponent],
+  templateUrl: './parent.component.html'
+})
+export class ParentComponent {
+  userName = 'Alex';
+
+  changeName(): void {
+    this.userName = this.userName === 'Maria'? 'Alex': 'Maria';
+  }
+}
