@@ -5,7 +5,8 @@ import { ChildComponent } from '../child/child.component';
   selector: 'app-parent',
   standalone: true,
   imports: [ChildComponent],
-  templateUrl: './parent.component.html'
+  templateUrl: './parent.component.html',
+  styleUrl: './parent.component.css'
 })
 export class ParentComponent {
   userName = 'Alex';
