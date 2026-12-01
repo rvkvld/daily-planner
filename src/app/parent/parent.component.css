@@ -1,4 +1,5 @@
 :host {
   display: block;
-  zoom: 0.9;
+  zoom: normal;
+  margin-top: 16px;
 }
