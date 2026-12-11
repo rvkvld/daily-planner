@@ -5,7 +5,6 @@ import {  AddTaskComponent } from "../add-task/add-task.component";
 import { DatePipe } from "@angular/common";
 import { TimeLeftPipe } from "../time-left.pipe";
 import { HighlightDirective } from "../highlight.directive";
-import { UserComponent } from "../user/user.component";
 
 const today = new Date();
 @Component({
@@ -33,7 +32,8 @@ export class DayPlannerComponent {
       lastId = 1;
     }
 
-    const inputDate = new Date(taskData.date);
+    // "YYYY-MM-DD" alone is parsed as UTC midnight; add a time so it is local
+    const inputDate = new Date(`${taskData.date}T00:00`);
     const today = new Date();
     const isDueToday = 
       inputDate.getFullYear()=== today.getFullYear() &&

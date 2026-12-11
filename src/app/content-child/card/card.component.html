@@ -1,0 +1,14 @@
+<!-- <section style="border: 1px solid gray; padding: 16px;">
+  <h2>Account details</h2> -->
+  <!-- Whatever the parent puts inside <app-card> is shown here -->
+  <!-- <ng-content></ng-content>
+</section> -->
+<section style="border: 1px solid gray; padding: 16px;">
+  <header>
+    <ng-content select="[card-title]">
+      <h2>Account details</h2>
+    </ng-content>
+  </header>
+
+  <ng-content></ng-content>
+</section>

@@ -15,7 +15,7 @@ export class TaskComponent {
   onComplete(){
     if(this.task){
       this.task.completed = true;
-      this.completeTask.emit();
+      this.completeTask.emit(this.task);
     }
   }
 }

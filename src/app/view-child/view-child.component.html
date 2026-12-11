@@ -1,0 +1,6 @@
+<p>@ViewChild Decorator in Angular</p>
+<!-- #searchInput is a template reference variable; @ViewChild('searchInput') in the .ts file finds it -->
+<input #searchInput [(ngModel)]="searchText">
+<!-- Calls clearAndFocus(), which uses the queried ElementRef to focus the input -->
+<button type="button" (click)="clearAndFocus()">Clear and focus</button>
+<app-profile-page></app-profile-page>
