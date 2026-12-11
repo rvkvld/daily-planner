@@ -1,0 +1,7 @@
+@if (profile) {
+<p class="name">{{ profile.name }}</p>
+<p>{{ profile.email }}</p>
+} @else {
+<p>User not found</p>
+}
+<p>Last loaded: {{ lastLoaded | date: 'mediumTime' }}</p>
